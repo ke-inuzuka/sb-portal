@@ -321,3 +321,8 @@ html.fb-picking iframe{pointer-events:none}
 .upcoming-event-card .upcoming-event-topline{flex-direction:row;align-items:center;justify-content:flex-start}
 .upcoming-event-topline .cls-badge{padding:2px 9px 2px 3px;overflow:visible}
 .cls-badge,.upcoming-event-topline .cls-badge{padding:2px 10px}
+/* プロジェクト連絡からの申込ボタン */
+.pj-apply-row{display:flex;flex-wrap:wrap;gap:8px;flex:0 0 100%;width:100%;margin:8px 0 2px}
+.pj-apply{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--c,#163a66);color:#fff!important;font-size:.82rem;font-weight:900;text-decoration:none;box-shadow:0 4px 10px #10233f1f}
+.pj-apply:hover{filter:brightness(.92)}
+.pj-apply:focus-visible{outline:3px solid #2d73db80;outline-offset:2px}
