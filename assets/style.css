@@ -326,3 +326,31 @@ html.fb-picking iframe{pointer-events:none}
 .pj-apply{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--c,#163a66);color:#fff!important;font-size:.82rem;font-weight:900;text-decoration:none;box-shadow:0 4px 10px #10233f1f}
 .pj-apply:hover{filter:brightness(.92)}
 .pj-apply:focus-visible{outline:3px solid #2d73db80;outline-offset:2px}
+/* 今週の予定（お知らせ欄） */
+.week-notice{grid-template-columns:92px minmax(0,1fr);align-items:start;border-left-color:#163a66}
+.week-notice:hover{transform:none}
+.week-notice .important-notice-copy>span{color:#163a66}
+.wk-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:0}
+.wk-row{display:grid;grid-template-columns:74px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid #e8edf4}
+.wk-row:first-child{border-top:0;padding-top:4px}
+.wk-day b{display:block;color:#163a66;font-size:1.05rem;font-weight:950;line-height:1.2}
+.wk-day small{color:#637389;font-size:.78rem;font-weight:800}
+.wk-items{display:grid;gap:8px}
+.wk-item{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wk-main{min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.wk-time{color:#173150;font-size:.84rem;font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wk-main b{color:#173150;font-size:.92rem;font-weight:900;line-height:1.45}
+.wk-main small{color:#637389;font-size:.8rem;font-weight:700}
+.wk-apply{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:34px;padding:0 13px;border-radius:999px;background:#163a66;color:#fff!important;font-size:.8rem;font-weight:900;text-decoration:none}
+.wk-apply:hover{background:#0f2c50}
+.wk-apply:focus-visible{outline:3px solid #2d73db80;outline-offset:2px}
+.wk-closed{flex:none;font-size:.74rem;font-weight:800;color:#8592a3;border:1px solid #d5dde8;border-radius:999px;padding:3px 10px}
+@media (max-width:760px){
+  .week-notice{grid-template-columns:1fr;gap:4px}
+  .week-notice>time{display:none}
+  .wk-row{grid-template-columns:54px minmax(0,1fr);gap:8px}
+  .wk-day b{font-size:.98rem}
+  .wk-main{flex-direction:column;align-items:flex-start;gap:1px}
+  .wk-main b{font-size:.88rem}
+  .wk-item{align-items:center}
+}
