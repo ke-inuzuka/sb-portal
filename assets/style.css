@@ -354,3 +354,26 @@ html.fb-picking iframe{pointer-events:none}
   .wk-main b{font-size:.88rem}
   .wk-item{align-items:center}
 }
+/* 今週の予定：予定ごとに枠で区切る */
+.wk-hiroshima{--wk:#1f63b8}.wk-steam{--wk:#7a3fb5}.wk-yasuura{--wk:#1f7a4d}.wk-yokogawa{--wk:#c9432e}.wk-special{--wk:#b7791f}
+.wk-row{padding:12px 0}
+.wk-day em{display:inline-block;margin-top:4px;font-style:normal;font-size:.68rem;font-weight:900;color:#fff;background:#163a66;border-radius:999px;padding:1px 8px}
+.wk-items{gap:8px}
+.wk-item{position:relative;padding:10px 12px 10px 14px;border-radius:12px;background:color-mix(in srgb,var(--wk) 6%,#fff);border:1px solid color-mix(in srgb,var(--wk) 22%,#fff);border-left:5px solid var(--wk)}
+.wk-main{display:block}
+.wk-top{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-bottom:2px}
+.wk-time{font-size:.86rem}
+.wk-pj{font-size:.7rem;font-weight:900;color:var(--wk);background:#fff;border:1px solid color-mix(in srgb,var(--wk) 40%,#fff);border-radius:999px;padding:0 8px;line-height:1.6}
+.wk-main b{display:block;font-size:.95rem}
+.wk-main small{display:block;margin-top:1px}
+.wk-apply{background:var(--wk)}
+.wk-apply:hover{background:var(--wk);filter:brightness(.9)}
+@media (max-width:760px){
+  .wk-row{grid-template-columns:1fr;gap:6px;padding:12px 0}
+  .wk-day{display:flex;align-items:baseline;gap:2px}
+  .wk-day b{display:inline;font-size:1.02rem}
+  .wk-day em{margin:0 0 0 8px;align-self:center}
+  .wk-item{flex-direction:column;align-items:stretch;gap:8px;padding:11px 12px 11px 13px}
+  .wk-apply{justify-content:center;min-height:40px;font-size:.86rem}
+  .wk-closed{align-self:flex-start}
+}
