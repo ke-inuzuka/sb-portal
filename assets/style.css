@@ -484,3 +484,20 @@ html.fb-picking iframe{pointer-events:none}
 .topbar nav.site-menu[hidden]{display:none}
 .topbar nav.site-menu a{white-space:normal}
 .topbar nav.site-menu a:after{display:none}
+/* SB科全体チャット（プロジェクト欄の先頭） */
+.pj-allchat{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:18px;background:#163a66;color:#fff!important;text-decoration:none;box-shadow:0 10px 28px #163a6633}
+.pj-allchat:hover{background:#0f2c50}
+.pj-allchat:focus-visible{outline:3px solid #2d73db80;outline-offset:2px}
+.pj-allchat-icon{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#ffffff22}
+.pj-allchat-text{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}
+.pj-allchat-text b{font-size:1rem;font-weight:900}
+.pj-allchat-text small{color:#c9d6e8;font-size:.8rem;font-weight:700}
+.pj-allchat>svg{flex:none;opacity:.8}
+/* ヘッダー右端の JOYN SYSTEM */
+.hd-joyn{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px 0 6px;border-radius:999px;background:#f29a2e;color:#10233f!important;font-size:.86rem;font-weight:900;text-decoration:none;white-space:nowrap}
+.hd-joyn:hover{filter:brightness(1.05)}
+.hd-joyn:focus-visible{outline:3px solid #8fb6ff;outline-offset:2px}
+.hd-joyn-icon{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0d2748}
+.hd-joyn-icon svg{width:24px;height:24px}
+@media (max-width:760px){.hd-joyn{font-size:.76rem;padding:0 11px 0 5px;min-height:38px;gap:5px}.hd-joyn-icon{width:28px;height:28px}}
+@media (max-width:360px){.sb-head .brand strong{display:none}}
