@@ -384,3 +384,43 @@ html.fb-picking iframe{pointer-events:none}
 .wk-apply,.wk-apply:hover{background:#163a66;filter:none}
 .wk-apply:hover{background:#0f2c50}
 .wk-day em{background:none;color:#637389;border:1px solid #cfd8e4;font-weight:800}
+/* 今週の予定：コンパクト表示 */
+.week-notice{grid-template-columns:1fr;gap:0;padding:14px 16px;min-height:0}
+.week-notice>time{display:none}
+.week-notice h2{margin:0 0 4px}
+.wk-list{margin-top:4px}
+.wk-row{grid-template-columns:56px minmax(0,1fr);gap:8px;padding:6px 0}
+.wk-row:first-child{padding-top:2px}
+.wk-day{display:block}
+.wk-day b{display:inline;font-size:.92rem}
+.wk-day small{font-size:.72rem}
+.wk-day em{display:none}
+.wk-items{gap:0}
+.wk-item{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;padding:4px 0 4px 10px;background:none;border:0;border-left:3px solid var(--wk);border-radius:0;margin:2px 0}
+.wk-main{min-width:0}
+.wk-top{margin:0;gap:2px 8px}
+.wk-time{font-size:.78rem;color:#4f6076}
+.wk-pj{font-size:.68rem}
+.wk-main b{display:inline;font-size:.88rem;line-height:1.4}
+.wk-main small{display:inline;margin-left:6px;font-size:.74rem}
+.wk-apply{min-height:28px;padding:0 10px;font-size:.74rem;gap:3px}
+.wk-closed{font-size:.68rem;padding:1px 8px}
+@media (max-width:760px){
+  .week-notice{padding:12px 12px}
+  .wk-row{grid-template-columns:44px minmax(0,1fr);gap:6px;padding:6px 0}
+  .wk-day{display:block}
+  .wk-day b{display:block;font-size:.86rem;line-height:1.2}
+  .wk-day small{font-size:.68rem}
+  .wk-item{flex-direction:row;align-items:center;gap:8px;padding:3px 0 3px 8px}
+  .wk-main b{font-size:.84rem}
+  .wk-main small{display:block;margin:0;font-size:.7rem}
+  .wk-apply{min-height:30px;padding:0 10px;font-size:.74rem;justify-content:center}
+  .wk-closed{align-self:center}
+}
+@media (max-width:760px){
+  .wk-pj{display:none}
+  .wk-main{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;align-items:baseline}
+  .wk-top{grid-column:1;grid-row:1}
+  .wk-main small{grid-column:2;grid-row:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .wk-main b{grid-column:1/-1;grid-row:2}
+}
