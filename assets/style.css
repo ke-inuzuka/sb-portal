@@ -424,3 +424,35 @@ html.fb-picking iframe{pointer-events:none}
   .wk-main small{grid-column:2;grid-row:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .wk-main b{grid-column:1/-1;grid-row:2}
 }
+/* 今週の予定 v3：余白を確保し、授業名を冒頭に */
+.week-notice{padding:16px 18px}
+.week-notice h2{margin:0 0 6px}
+.wk-row{grid-template-columns:64px minmax(0,1fr);gap:12px;padding:10px 0}
+.wk-day b{display:block;font-size:1rem;line-height:1.3}
+.wk-items{gap:10px}
+.wk-item{border-left:2px solid #d5dde8;padding:2px 0 2px 12px;margin:0;gap:14px}
+.wk-main{display:block;min-width:0}
+.wk-main .wk-cls{display:inline-flex;margin:0 0 3px;font-size:.68rem;padding:1px 8px}
+.wk-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:0}
+.wk-time{font-size:.8rem;color:#4f6076}
+.wk-top small{display:inline;margin:0;font-size:.76rem;color:#637389;font-weight:700}
+.wk-main b{display:block;margin-top:1px;font-size:.92rem;line-height:1.45}
+@media (max-width:760px){
+  .week-notice{padding:14px 14px}
+  .wk-row{grid-template-columns:1fr;gap:6px;padding:12px 0}
+  .wk-day{display:flex;align-items:baseline;gap:2px}
+  .wk-day b{display:inline;font-size:.98rem}
+  .wk-day small{font-size:.76rem}
+  .wk-items{gap:12px}
+  .wk-item{padding:1px 0 1px 12px;gap:10px}
+  .wk-main{display:block}
+  .wk-top small{white-space:normal;overflow:visible}
+  .wk-main b{font-size:.9rem}
+  .wk-apply{min-height:32px;padding:0 12px;font-size:.76rem}
+}
+@media (min-width:761px){
+  .wk-main{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:center}
+  .wk-main .wk-cls{grid-column:1;grid-row:1;margin:0}
+  .wk-main .wk-top{grid-column:2;grid-row:1}
+  .wk-main b{grid-column:1/-1;grid-row:2;margin-top:3px}
+}
