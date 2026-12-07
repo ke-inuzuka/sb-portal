@@ -377,3 +377,10 @@ html.fb-picking iframe{pointer-events:none}
   .wk-apply{justify-content:center;min-height:40px;font-size:.86rem}
   .wk-closed{align-self:flex-start}
 }
+/* 今週の予定：色を抑えた落ち着いた表示 */
+.wk-item{background:#f7f9fc;border:1px solid #e3e9f1;border-left:3px solid var(--wk)}
+.wk-pj{background:none;border:0;padding:0;color:#637389;font-weight:800}
+.wk-pj:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--wk);margin-right:5px;vertical-align:1px}
+.wk-apply,.wk-apply:hover{background:#163a66;filter:none}
+.wk-apply:hover{background:#0f2c50}
+.wk-day em{background:none;color:#637389;border:1px solid #cfd8e4;font-weight:800}
