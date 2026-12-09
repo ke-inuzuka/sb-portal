@@ -501,3 +501,8 @@ html.fb-picking iframe{pointer-events:none}
 .hd-joyn-icon svg{width:24px;height:24px}
 @media (max-width:760px){.hd-joyn{font-size:.76rem;padding:0 11px 0 5px;min-height:38px;gap:5px}.hd-joyn-icon{width:28px;height:28px}}
 @media (max-width:360px){.sb-head .brand strong{display:none}}
+/* 直近の予定（自動で7日分を表示） */
+.week-notice h2 .up-range{margin-left:4px;font-size:.82em;font-weight:800;color:#4f6076}
+.wk-acts{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.up-empty{margin:6px 0 0;color:#4f6076;font-size:.9rem;line-height:1.7}
+@media (max-width:760px){.wk-acts{align-items:flex-end}}
