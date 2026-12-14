@@ -506,3 +506,4 @@ html.fb-picking iframe{pointer-events:none}
 .wk-acts{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 .up-empty{margin:6px 0 0;color:#4f6076;font-size:.9rem;line-height:1.7}
 @media (max-width:760px){.wk-acts{align-items:flex-end}}
+.cls-sbt{--cb:#0f766e}
