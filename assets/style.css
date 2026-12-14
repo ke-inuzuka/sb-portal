@@ -507,3 +507,5 @@ html.fb-picking iframe{pointer-events:none}
 .up-empty{margin:6px 0 0;color:#4f6076;font-size:.9rem;line-height:1.7}
 @media (max-width:760px){.wk-acts{align-items:flex-end}}
 .cls-sbt{--cb:#0f766e}
+.upcoming-event-image.img-contain{background:#eaf3fc}
+.upcoming-event-image.img-contain img{object-fit:contain;transform:none}
