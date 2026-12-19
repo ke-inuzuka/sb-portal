@@ -509,3 +509,14 @@ html.fb-picking iframe{pointer-events:none}
 .cls-sbt{--cb:#0f766e}
 .upcoming-event-image.img-contain{background:#eaf3fc}
 .upcoming-event-image.img-contain img{object-fit:contain;transform:none}
+/* 申込受付中イベント：年の区切り */
+.ev-year{grid-column:1/-1;display:flex;align-items:baseline;gap:12px;margin:14px 0 2px;padding:0 0 8px;border-bottom:2px solid #d9dee6}
+.ev-year:first-child{margin-top:0}
+.ev-year-num{font-size:26px;font-weight:800;line-height:1;color:#0d2748;letter-spacing:.02em}
+.ev-year-num small{font-size:14px;margin-left:2px;font-weight:700}
+.ev-year-label{font-size:14px;font-weight:700;color:#5b6676}
+.ev-year-count{margin-left:auto;font-size:13px;font-weight:700;color:#5b6676}
+.ev-year-2027{margin-top:28px;border-bottom-color:#c9432e}
+.ev-year-2027 .ev-year-num{color:#c9432e}
+.ev-year-2027 .ev-year-label{color:#0d2748}
+@media (max-width:640px){.ev-year{margin-top:10px}.ev-year-2027{margin-top:22px}.ev-year-num{font-size:22px}}
